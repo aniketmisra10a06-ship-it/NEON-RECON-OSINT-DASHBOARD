@@ -1,3 +1,6 @@
+ <img width="300" height="300" alt="logo-icon" src="https://github.com/user-attachments/assets/85a6cd49-ac59-41e2-ad30-            5ae9f3ecb801" />
+
+
 # ⚡ NEON//RECON
 
 **A passive OSINT dashboard with a neon cyberpunk UI.** Point it at a domain or IP and it aggregates what the
