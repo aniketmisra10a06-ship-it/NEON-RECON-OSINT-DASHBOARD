@@ -3,6 +3,8 @@ This is one of the most advanced OSINT dashboards which stores data in real time
 
 <img width="2480" height="720" alt="logo-lockup" src="https://github.com/user-attachments/assets/6b453bdd-c28c-4ec6-ae42-be137fe160a4" />
 
+- By Aniket Misra
+
 
 
                                                         TOOL IN ACTION
