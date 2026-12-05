@@ -1,0 +1,25 @@
+services:
+  neon-recon:
+    build: .
+    image: neon-recon:latest
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      OSINT_DB_PATH: /data/osint.db
+    volumes:
+      - recon-data:/data
+    ports:
+      # Bound to localhost on purpose: the dashboard has no login and spends your API quota.
+      - "127.0.0.1:8000:8000"
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+
+volumes:
+  recon-data:
